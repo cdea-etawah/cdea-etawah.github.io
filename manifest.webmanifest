@@ -1,0 +1,26 @@
+{
+  "name": "CDEA इटावा — सदस्य रजिस्टर",
+  "short_name": "CDEA इटावा",
+  "description": "सिविल डिप्लोमा इंजीनियर्स संघ, सिंचाई विभाग उ.प्र. (जनपद इटावा) का आधिकारिक सदस्य रजिस्टर ऐप",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffbeb",
+  "theme_color": "#991b1b",
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
